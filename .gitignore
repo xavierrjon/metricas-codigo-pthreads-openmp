@@ -1,0 +1,14 @@
+# Build artifacts
+/bin/
+*.o
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
