@@ -1,0 +1,61 @@
+{
+  "problema": "Questao 3 - Calculo de Metricas de Codigo por Modulo",
+  "inicio": "2026-12-07T00:12:14.295469-04:00",
+  "fim": "2026-12-07T00:13:38.046620-04:00",
+  "dimensoes": [
+    {
+      "dimensao": "200x100",
+      "linhas": 200,
+      "colunas": 100,
+      "elementos": 20000
+    },
+    {
+      "dimensao": "1000x500",
+      "linhas": 1000,
+      "colunas": 500,
+      "elementos": 500000
+    },
+    {
+      "dimensao": "2500x1000",
+      "linhas": 2500,
+      "colunas": 1000,
+      "elementos": 2500000
+    },
+    {
+      "dimensao": "5000x2000",
+      "linhas": 5000,
+      "colunas": 2000,
+      "elementos": 10000000
+    },
+    {
+      "dimensao": "10000x2500",
+      "linhas": 10000,
+      "colunas": 2500,
+      "elementos": 25000000
+    },
+    {
+      "dimensao": "15000x4000",
+      "linhas": 15000,
+      "colunas": 4000,
+      "elementos": 60000000
+    }
+  ],
+  "threads": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "repeticoes_medidas": 10,
+  "execucoes_aquecimento": 1,
+  "semente": 42,
+  "tolerancia_validacao": 1e-09,
+  "implementacoes": [
+    "sequencial",
+    "pthreads",
+    "openmp"
+  ],
+  "comando": "python scripts/executar_experimentos.py --sem-plataforma"
+}
